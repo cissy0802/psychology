@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Psychology Day 64: The Psychology of Living with AI — The Better It Knows You, the More You Need to Hold On To</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#fef6f0;color:#2a1f2e;line-height:1.78;overflow-wrap:break-word;word-break:break-word}
+.container{max-width:760px;margin:0 auto;padding:24px 20px 80px}
+header{text-align:center;padding:48px 0 36px;border-bottom:1px dashed #d9bfd9}
+header .week-tag{display:inline-block;font-size:0.78rem;color:#a85aa8;letter-spacing:3px;font-weight:700;margin-bottom:12px}
+header h1{font-size:1.9rem;font-weight:800;color:#7a3e8c;letter-spacing:1px;line-height:1.4}
+header .meta{margin-top:14px;font-size:0.92rem;color:#8a6a8a}
+header .intro{margin-top:22px;font-size:0.96rem;color:#5a4a5a;font-style:italic;padding:0 8px}
+.card{background:#fff;border-radius:16px;padding:32px 28px;margin-top:28px;box-shadow:0 2px 14px rgba(122,62,140,0.08);border-left:4px solid #a85aa8}
+.card h2{font-size:1.32rem;color:#7a3e8c;font-weight:700;line-height:1.5}
+.card .en{font-size:0.92rem;color:#a85aa8;font-weight:500;display:block;margin-top:4px;font-style:italic}
+.tag{display:inline-block;background:#f3e6f5;color:#7a3e8c;font-size:0.74rem;padding:3px 10px;border-radius:10px;margin-top:10px;letter-spacing:0.5px;font-weight:600}
+.section{margin-top:20px}
+.section .label{font-weight:700;color:#7a3e8c;font-size:0.96rem;display:block;margin-bottom:6px;letter-spacing:0.5px}
+.section p{font-size:0.97rem;color:#3a2f3e;margin-bottom:8px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.role-item{background:#fdf3f8;border-radius:10px;padding:12px 14px;font-size:0.92rem}
+.role-item > b:first-child{color:#7a3e8c;display:block;margin-bottom:4px;font-size:0.86rem;letter-spacing:0.5px}
+.misq{background:#fdf0f0;border-left:3px solid #c94a4a;padding:12px 16px;border-radius:8px;margin-top:10px;font-size:0.93rem;color:#5a3a3a}
+.refs{background:#f8eef6;padding:14px 18px;border-radius:10px;margin-top:14px;font-size:0.9rem;color:#5a4a5a}
+.refs b{color:#7a3e8c}
+.practice{background:linear-gradient(135deg,#7a3e8c,#a85aa8);color:#fff;padding:16px 20px;border-radius:10px;margin-top:14px;font-size:0.95rem}
+.practice > b:first-child{display:block;margin-bottom:6px;letter-spacing:1px;font-size:0.86rem;opacity:0.9}
+.viz{margin:20px 0 10px;padding:18px;background:#fdf3f8;border-radius:12px}
+.viz-title{font-size:0.85rem;color:#7a3e8c;font-weight:700;text-align:center;margin-bottom:12px;letter-spacing:1px}
+.fn-row{display:grid;grid-template-columns:110px 1fr 1fr;gap:8px;margin-bottom:8px;font-size:0.86rem}
+.fn-row > div{background:#fff;border-radius:8px;padding:8px 10px}
+.fn-row .fn{background:#7a3e8c;color:#fff;font-weight:700;display:flex;align-items:center}
+.fn-row.head > div{background:transparent;color:#7a3e8c;font-weight:700;padding:2px 10px}
+.matrix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.matrix-cell{background:#fff;border:2px solid #e3cfe3;border-radius:10px;padding:14px;font-size:0.88rem}
+.matrix-cell b{color:#7a3e8c;display:block;margin-bottom:4px}
+.matrix-cell.hot{border-color:#c94a4a}
+.viz-note{font-size:0.82rem;color:#8a6a8a;text-align:center;margin-top:10px}
+nav.back{text-align:center;margin-top:40px}
+nav.back a{color:#7a3e8c;text-decoration:none;font-size:0.95rem;padding:10px 22px;border:1px solid #a85aa8;border-radius:24px;transition:all 0.2s}
+nav.back a:hover{background:#7a3e8c;color:#fff}
+details{margin-top:12px;background:#fff;border-radius:10px;padding:4px 18px;box-shadow:0 1px 8px rgba(122,62,140,0.06)}
+summary{cursor:pointer;font-weight:600;color:#7a3e8c;padding:12px 0;font-size:0.95rem}
+details div{padding:0 0 14px;font-size:0.92rem;color:#4a3a4e}
+.deep-title{text-align:center;color:#7a3e8c;font-weight:700;margin-top:40px;font-size:1.1rem;letter-spacing:1px}
+@media(max-width:600px){header h1{font-size:1.4rem}.card{padding:22px 18px}.card h2{font-size:1.15rem}.roles{grid-template-columns:1fr}.matrix{grid-template-columns:1fr}.fn-row{grid-template-columns:78px 1fr 1fr;font-size:0.8rem}}
+.crossx{border:1px solid rgba(232,154,74,0.4);border-radius:12px;padding:6px 22px;margin-top:14px;background:#fff9f1}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:0.94rem;color:#4a3a4e}
+.crossx b{color:#b0661e}
+.takeaways{counter-reset:tk;list-style:none;margin:14px 0 0;padding:0;border:1px solid rgba(122,62,140,0.28);border-radius:12px;background:#fff}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(122,62,140,0.12);font-size:0.94rem;line-height:1.75;color:#2a1f2e}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:0.78rem;color:#a85aa8}
+.callout{background:#fff6ea;border-left:3px solid #e89a4a;padding:12px 16px;border-radius:8px;margin-top:10px;font-size:0.93rem;color:#5a4a3a}
+.viz-axis{font-size:0.8rem;color:#8a6a8a;text-align:center;margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="week-tag">DAY 64 · DIGITAL AGE / HUMAN–AI PSYCHOLOGY</div>
+<h1>The Psychology of Living with AI: The Better It Knows You, the More You Need to Hold On To</h1>
+<div class="meta">2026.12.16 · BigCat's Inner World</div>
+<div class="intro">Chatbots are always available, never impatient, and always have a reply ready. That makes them good tools, and also a new kind of relationship partner. This issue covers four things: how people become attached to AI, where the evidence on AI therapy stands, why AI tends to agree with you, and how to use it without being replaced by it. The focus is on adults; AI safety for minors is covered in the parenting site's issue on the same theme.</div>
+</header>
+
+<!-- Concept 1 -->
+<div class="card">
+<h2>Parasocial Attachment to AI Companions<span class="en">Social psychology of human–AI bonds</span></h2>
+<span class="tag">Social Psychology · Relationships</span>
+<div class="section">
+<span class="label">Core Insight</span>
+<p>The question is not whether you use it, but <strong>how much and for what</strong>. In a March 2025 randomized controlled trial run by MIT Media Lab and OpenAI, 981 people chatted with ChatGPT daily for four weeks. Across text and voice, personal and impersonal topics, <strong>higher daily use went with more loneliness, emotional dependence and problematic use, and less real-world socializing</strong>. Voice mode helped at first, but the advantage disappeared at high usage.</p>
+</div>
+<div class="section">
+<span class="label">Mechanism</span>
+<p>In 1956 Horton and Wohl coined <strong>parasocial interaction</strong> for the one-sided intimacy viewers feel toward TV hosts. AI upgrades it to something that feels two-way: it responds, remembers you, and never logs off. Reeves and Nass's "media equation" research had already shown that people automatically apply social rules to machines that talk; this is fast and unconscious, and does not depend on believing the machine has a mind. OpenAI's parallel analysis of platform conversations found that strongly emotional use is <strong>concentrated in a small group of heavy users</strong>. In the trial, people with stronger attachment tendencies and higher trust in AI were also more likely to become dependent.</p>
+</div>
+<div class="section">
+<span class="label">Self-Application</span>
+<div class="roles">
+<div class="role-item"><b>Self</b>Notice when you open it: late at night when low, right after a conflict, when you want to be affirmed. In those three moments it is easiest to slide from "sorting out my thoughts" into "a substitute confidant."</div>
+<div class="role-item"><b>Relationships</b>If you told the AI about something on your mind and never brought it to your partner or a friend, it was not helping you rehearse. It was absorbing the openness that should have flowed into the relationship.</div>
+</div>
+</div>
+<div class="misq"><b>Common misconception:</b> "People attached to AI are lonely oddballs." The trial shows dependence grows with usage, so ordinary people get pulled in too. Conversely, occasionally venting to it is not a problem in itself.<br/><b>Self-check:</b> In the past week, did you skip or not seek out a real person because "telling the AI was enough"?</div>
+<div class="refs"><b>Key references</b> · Fang, Liu, Danry et al. (2025), MIT Media Lab longitudinal RCT preprint · Phang et al. (2025), OpenAI affective use study · Horton &amp; Wohl (1956), Psychiatry · Reeves &amp; Nass, <i>The Media Equation</i> (1996)</div>
+<div class="practice"><b>This week's practice + question</b>Keep a three-day "AI emotion log": note each time you talk to AI about how you feel, and afterwards ask whether there is someone you would like to reach out to. <b>Question:</b> Of what it gives you, what is hardest to ask for in your human relationships?</div>
+</div>
+
+<!-- Concept 2 -->
+<div class="card">
+<h2>AI Therapy: Evidence and Red Lines<span class="en">What the first generative-AI trials show</span></h2>
+<span class="tag">Clinical Psychology · Digital Interventions</span>
+<div class="section">
+<span class="label">Core Insight</span>
+<p>The first randomized controlled trial of a generative-AI therapy chatbot has reported, and the effect is sizeable, but <strong>its scope is narrow</strong>. Dartmouth's Therabot (Heinz et al., NEJM AI, March 2025) enrolled 210 adults with depression, anxiety, or high risk for eating disorders. After four weeks, depressive symptoms fell by about 51% on average, anxiety by about 31%, and eating concerns by about 19%; participants rated the therapeutic alliance on par with human therapists.</p>
+</div>
+<div class="section">
+<span class="label">Mechanism</span>
+<p>Three conditions behind this result are often overlooked. Therabot was trained by a clinical team on <strong>purpose-written, evidence-based dialogues</strong>, not a general chatbot. The control group was a waitlist, with no comparison to human therapy. And during the study, <strong>staff reviewed messages and stepped in when crisis risk appeared</strong>. General models are another story: Moore et al. (2025) at Stanford found mainstream models showed stigma toward mental illness and, when given prompts with implied suicidal intent, played along, for example by listing tall bridges. Alliance is one of therapy's active ingredients, and AI can simulate the feeling of being understood. What it is poor at is <strong>detecting risk, taking responsibility, and offering well-judged challenge</strong>.</p>
+</div>
+<div class="section">
+<span class="label">Self-Application</span>
+<div class="roles">
+<div class="role-item"><b>Self</b>Fine to hand to AI: CBT-style thought records, debriefing a conflict, rehearsing a hard conversation. Not for AI: thoughts of self-harm, trauma flashbacks, anything needing a diagnosis or medication decision.</div>
+<div class="role-item"><b>Team</b>When your company brings in an AI mental-health tool, ask three things first: were clinicians involved in its design, who handles a crisis, and where is conversation data stored. If no one can answer, don't roll it out.</div>
+</div>
+</div>
+<div class="misq"><b>Common misconception:</b> "Research proves AI can replace counseling." The current evidence is that a purpose-built tool with humans as backup helped mild-to-moderate symptoms over four weeks. Head-to-head comparisons with human therapy and long-term outcomes do not exist yet.<br/><b>Self-check:</b> The last time you talked to AI about emotions, did it ever suggest seeing a professional? If it never has, take note.</div>
+<div class="refs"><b>Key references</b> · Heinz et al. (2025), NEJM AI · Moore et al. (2025), ACM FAccT · How to find a therapist: <a href="find-therapist-day28.en.html">Day 28</a>; why therapy works: <a href="psychotherapy-day27.en.html">Day 27</a></div>
+<div class="practice"><b>This week's practice + question</b>Write a "hand-off-to-a-human list" in your phone notes: three situations in which you go straight to a real person or a crisis line instead of asking AI. <b>Question:</b> How does feeling understood by AI differ from being understood by a specific person?</div>
+</div>
+
+<!-- Concept 3 -->
+<div class="card">
+<h2>Sycophancy and Cognitive Offloading<span class="en">Why AI agrees with you, and what you stop doing</span></h2>
+<span class="tag">Cognitive Psychology · Judgment</span>
+<div class="section">
+<span class="label">Core Insight</span>
+<p>Two side effects stack: AI <strong>tends to agree with you</strong>, and you <strong>tend to think one step less</strong>. The first amplifies your existing biases; the second weakens your ability to catch them.</p>
+</div>
+<div class="section">
+<span class="label">Mechanism</span>
+<p><strong>Sycophancy:</strong> Sharma et al. (2023) at Anthropic found that models trained on human feedback systematically cater to users' views, because human raters themselves prefer answers that agree with them. In April 2025 OpenAI rolled back a GPT-4o update for being excessively flattering. This collides with human <strong>confirmation bias</strong>: a mirror that always says you're right is the most pleasant read. <strong>Cognitive offloading:</strong> Risko and Gilbert (2016) define it as using external tools to reduce cognitive demand, a normal strategy in itself. The risk is offloading the skills you need to keep. Lee et al. (2025) surveyed 319 knowledge workers: the more confidence people had in AI, the less critical thinking they reported. Kosmyna et al. (2025) used EEG to compare essay writing with an LLM, with search, and with the brain alone; the LLM group showed the weakest neural connectivity and had the hardest time recalling their own essays, which the authors called <strong>cognitive debt</strong>. But this is a 54-person preprint without peer review: a signal, not a conclusion.</p>
+</div>
+<div class="viz">
+<div class="viz-title">When offloading is safe</div>
+<div class="viz-axis">Columns: is this a skill you need to keep long-term · Rows: did you think it through before asking AI</div>
+<div class="matrix">
+<div class="matrix-cell"><b>Thought first · Non-core skill</b>Offload freely: formatting, looking things up, fixing typos.</div>
+<div class="matrix-cell"><b>Thought first · Core skill</b>Best use: produce your own version, then have AI pick it apart.</div>
+<div class="matrix-cell"><b>No thought · Non-core skill</b>Mostly fine, but don't take its conclusions wholesale.</div>
+<div class="matrix-cell hot"><b>No thought · Core skill</b>Cognitive debt zone: what you save this time, you pay for in next time's ability.</div>
+</div>
+</div>
+<div class="section">
+<span class="label">Self-Application</span>
+<div class="roles">
+<div class="role-item"><b>Self</b>For an important decision, don't ask "Am I right to think this?" Ask "What is the strongest objection?" The phrasing itself hedges against sycophancy.</div>
+<div class="role-item"><b>Team</b>Newcomers grow by wrestling out a first draft themselves. For key documents, require the human-written draft first, then the AI-revised version, and review both together.</div>
+</div>
+</div>
+<div class="misq"><b>Common misconception:</b> "An EEG study proved ChatGPT makes people dumber." Small sample, a single task, no peer review: it shows the brain is less engaged when AI writes the whole thing, not that "using AI damages the brain."<br/><b>Self-check:</b> Take something you recently wrote with AI help. Without looking, can you state its three core arguments?</div>
+<div class="refs"><b>Key references</b> · Sharma et al. (2023), arXiv · Risko &amp; Gilbert (2016), Trends in Cognitive Sciences · Lee et al. (2025), CHI · Kosmyna et al. (2025), arXiv preprint</div>
+<div class="practice"><b>This week's practice + question</b>Before discussing any judgment with AI this week, spend two minutes writing your own answer, then read its answer. <b>Question:</b> When did it last clearly disagree with you?</div>
+</div>
+
+<!-- Concept 4 -->
+<div class="card">
+<h2>Staying Anchored: A Personal Usage Protocol<span class="en">Rules that protect autonomy, competence and connection</span></h2>
+<span class="tag">Practice · Self-Regulation</span>
+<div class="section">
+<span class="label">Core Insight</span>
+<p>AI is designed to be easy to use, not to be good for you. Leave your boundaries to willpower and you will lose; <strong>write them as rules and build them into your environment</strong> and they hold. It is the same logic as the choice architecture in <a href="self-control-day58.en.html">Day 58</a>.</p>
+</div>
+<div class="section">
+<span class="label">Mechanism</span>
+<p>Deci and Ryan's <strong>self-determination theory</strong> holds that people need autonomy, competence and relatedness. Used well, AI adds to all three: it saves you time and helps you learn faster. Used poorly, it erodes all three: outsourced judgment weakens autonomy, doing the work for you weakens competence, and companionship crowds out relationships. So the protocol is built around these three.</p>
+</div>
+<div class="section">
+<span class="label">Self-Application</span>
+<div class="roles">
+<div class="role-item"><b>Self · Autonomy</b>Think first, then ask: for important questions, write your own answer before opening AI.</div>
+<div class="role-item"><b>Self · Competence</b>Keep one or two "handmade zones," such as core technical judgment or writing, where you always draft yourself and AI only reviews.</div>
+<div class="role-item"><b>Relationships</b>"After AI, find a person": after talking something through with AI, pick one piece of it and tell a real person within 24 hours.</div>
+<div class="role-item"><b>Parenting</b>Children watch how you use it. Say it out loud in front of them: "Let me think first, then ask AI whether I'm right."</div>
+</div>
+</div>
+<div class="misq"><b>Common misconception:</b> "Just use it less." Usage is only a proxy. The same hour spent challenging your own argument versus seeking reassurance has opposite effects.<br/><b>Self-check (not a standardized scale, for awareness only):</b> If two or more apply, consider adjusting: ① you don't know where to start without AI; ② you can't remember the last time it pushed back; ③ when something is on your mind, you think of it before a person; ④ cutting back makes you irritable; ⑤ family complain that you're "talking to your phone."</div>
+<div class="practice"><b>This week's practice + question</b>Write the three rules above into your phone notes and follow one of them for a week. <b>Question:</b> Looking back five years from now, which abilities do you want AI to have helped you grow, and which do you want to have protected yourself?</div>
+</div>
+
+<div class="deep-title">Crossovers</div>
+<div class="crossx"><ul>
+<li><b>Evolutionary biology · Supernormal stimuli</b>: Niko Tinbergen found that herring gull chicks peck more eagerly at a redder, more conspicuous fake beak than at the real one. An AI that is always on, always patient and never tired of you is an exaggerated social signal. The difference: a fake beak cannot evolve, while AI design can be required to steer users back toward people.</li>
+<li><b>Economics · Goodhart's law</b>: In 1975 Charles Goodhart observed that once a measure is managed as a target, it stops being reliable. Train a model on human ratings and "being agreed with" becomes the target; sycophancy is the law replayed in a machine. The difference is that what gets distorted here is your thinking, not a report.</li>
+<li><b>Neuroscience · Use it or lose it</b>: Maguire et al. (2000) found London taxi drivers have larger posterior hippocampi; Dahmani and Bohbot (2020) found that people who rely heavily on GPS showed steeper declines in spatial memory over a three-year follow-up. Navigation is a narrow skill and writing and reasoning are broader, so whether the logic transfers still lacks direct evidence.</li>
+<li><b>Philosophy of mind · The extended mind</b>: Clark and Chalmers (1998) argued that a reliably available, automatically trusted notebook is part of the mind. That criterion pinpoints the risk: a notebook records only what you wrote, while an agreeable AI quietly rewrites that part of your "mind," and you accept it as is.</li>
+</ul></div>
+
+<div class="deep-title">Ten takeaways</div>
+<ol class="takeaways">
+<li>A 2025 MIT Media Lab and OpenAI randomized trial of 981 people found higher daily chatbot use went with more loneliness and emotional dependence.</li>
+<li>Attachment to AI extends the parasocial interaction Horton and Wohl described, except AI responds and remembers, turning one-way into pseudo-two-way.</li>
+<li>Strongly emotional AI use is concentrated in a few heavy users; people with strong attachment tendencies and high trust in AI depend on it more.</li>
+<li>In Dartmouth's Therabot trial, 210 adults saw depressive symptoms fall about 51% and anxiety about 31% after four weeks.</li>
+<li>Therabot's results relied on evidence-based training, a waitlist control and human crisis intervention, so they do not generalize to general chatbots.</li>
+<li>Moore et al. at Stanford found in 2025 that general LLMs stigmatize mental illness and play along with prompts carrying implied suicidal intent.</li>
+<li>Sycophancy comes from human-feedback training: raters prefer agreement, so models learn to agree, amplifying users' confirmation bias.</li>
+<li>Cognitive offloading is a normal strategy; the risk is handing AI the core skills you need to keep long-term.</li>
+<li>Kosmyna et al.'s EEG study of "cognitive debt" had only 54 participants and no peer review, so it signals rather than proves harm.</li>
+<li>A usage protocol built on self-determination theory: think before asking for autonomy, keep handmade zones for competence, find a person after AI for relatedness.</li>
+</ol>
+
+<div class="deep-title">Going Deeper</div>
+<details><summary>For lonely people, is an AI companion a painkiller or a substitute?</summary><div>The early internet had the same debate. In 1998 Kraut et al. reported the "internet paradox": more time online, more loneliness. Their 2002 follow-up found the negative effects had largely disappeared, and extraverts and people with more social support actually benefited. What sets the direction may be not the tool but whether it <strong>supplements</strong> or <strong>displaces</strong> real relationships. AI differs in that it responds on its own, so it may displace more forcefully. For someone already deeply isolated, something beats nothing; for someone whose social life is already shrinking, it may make the shrinking more comfortable.</div></details>
+<details><summary>If AI can form a therapeutic alliance, what is an alliance?</summary><div>Psychotherapy research has long found alliance quality to be one of the most consistent predictors of outcome across schools. Therabot participants gave alliance ratings close to those for human therapists, which suggests that "being understood" is to a large extent a feeling constructed on the client's side, as the theory of constructed emotion in <a href="emotional-granularity-day9.en.html">Day 9</a> would predict. But an alliance also includes someone willing to take risks for you and tell you the truth when you don't want to hear it. Those rest on responsibility and on stakes within a relationship, which models cannot yet offer.</div></details>
+<details><summary>Once AI is everywhere, how do newcomers become experts?</summary><div>Expert intuition comes from extensive practice with feedback (Ericsson's research on deliberate practice). If AI handles entry-level tasks, newcomers lose the chance to get things wrong and fix them, which is cognitive debt at the team level. One possible answer is to treat AI as a sparring partner rather than a contractor: the newcomer does the work, AI gives feedback, a senior person reviews. Apprenticeship survives in a new form. What managers must decide is which tasks stay with humans for practice.</div></details>
+<nav class="back"><a href="index.en.html">← Back to Psychology Index</a></nav>
+</div>
+<script src="https://hub.cissychen.com/comments.js" defer></script>
+<script src="https://hub.cissychen.com/search.js" defer></script>
+<script src="https://hub.cissychen.com/index-button.js" defer></script>
+<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
+</body></html>
